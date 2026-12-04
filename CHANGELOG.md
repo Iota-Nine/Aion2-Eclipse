@@ -1,5 +1,20 @@
 # Eclipse release notes
 
+## 3.0.47 — 4 December 2026
+
+## English
+
+- Server names, skills and NPC data have been refreshed for AION 2 regions.
+- Party join notifications are now handled when the server roster omits a member.
+- Repeated rosters and party slot changes are handled more reliably, without restoring an old group after leaving.
+
+## Français
+
+- Les noms de serveurs, les compétences et les créatures ont été actualisés pour les différentes régions d’AION 2.
+- Les notifications d’arrivée dans le groupe sont prises en compte lorsque la liste du serveur omet un membre.
+- Les listes répétées et les changements de place dans le groupe sont mieux gérés, sans réafficher un ancien groupe après une sortie.
+
+
 ## 3.0.46 — 18 November 2026
 
 ## English
